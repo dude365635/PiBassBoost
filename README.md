@@ -20,7 +20,7 @@ The install script requires the following:
 
 To install, just clone the repo, move into it and run the script:
 ```bash
-git clone https://github.com/dude363635/PiBassBoost.git
+git clone https://github.com/dude365635/PiBassBoost.git
 cd PiBassBoost
 chmod +x install.sh
 ./install.sh
